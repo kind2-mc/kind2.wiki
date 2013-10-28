@@ -1,0 +1,1 @@
+Welcome to the kind2 wiki!
