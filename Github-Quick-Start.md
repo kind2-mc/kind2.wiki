@@ -1,6 +1,4 @@
-# Github Quick Start
-
-## Install and Understand Git and Github
+# Install and Understand Git and Github
 
 Read the [Github Bootcamp](https://help.github.com/categories/54/articles) articles on how to set up Git and how to fork a repository. 
 
@@ -8,7 +6,7 @@ Read [Understanding the GitHub Flow](https://guides.github.com/introduction/flow
 
 The remaining [Github Guides](https://guides.github.com/) are a useful source of more information.
 
-## Fork, Clone and Branch
+# Fork, Clone and Branch
 
 Fork the `master` branch of the repository [kind-mc/kind2](https://github.com/kind-mc/kind2.git) to get your own snapshot of the repository. You need to use the Github website for this. 
 
