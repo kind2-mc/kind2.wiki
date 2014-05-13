@@ -43,7 +43,7 @@ Open a pull request for your feature, you need to use the Github website for tha
 
 Create another branch for the next feature, you may delete the branch once your pull request has been merged to the upstream repository.
 
-# Testing and Merging Pull Requests
+# Test and Merge Pull Requests
 
 Checkout pull requests locally to test before merging, see https://help.github.com/articles/checking-out-pull-requests-locally.
 
