@@ -2,24 +2,26 @@
 
 Read the [Github Bootcamp](https://help.github.com/categories/54/articles) articles on how to set up Git and how to fork a repository. 
 
-Read [Understanding the GitHub Flow](https://guides.github.com/introduction/flow/).
+Read [Understanding the GitHub Flow](https://guides.github.com/introduction/flow/) for a basic introduction to the forking workflow. 
 
 The remaining [Github Guides](https://guides.github.com/) are a useful source of more information.
 
+We are using the [Git Flow Model](http://nvie.com/posts/a-successful-git-branching-model/) for releases. You don't need to have a deep understanding of it, since you will not be preparing releases. As explained below, this means you will create pull requests to the `develop` branch.
+
 # Fork, Clone and Branch
 
-Fork the `master` branch of the repository [kind-mc/kind2](https://github.com/kind-mc/kind2.git) to get your own snapshot of the repository. You need to use the Github website for this. 
+Fork the `develop` branch (which is the default branch) of the repository [kind2-mc/kind2](https://github.com/kind2-mc/kind2.git) to get your own snapshot of the repository. You need to use the Github website for this. 
 
 Clone the forked repository on your computer.
 
 ```
-git clone git@github.com:<USERNAME>/kind2.git
+git clone git@github.com:USERNAME/kind2.git
 ```
 
 Now create a branch with a sensible name for the feature you are working on. 
 
 ```
-git checkout -b <feature>
+git checkout -b FEATURE
 ```
 
 Create a branch for each feature, you do not need to fork and clone each time. 
@@ -34,12 +36,12 @@ When your feature is ready to be integrated, update your fork to pull in the cha
 
 ```
 git fetch upstream
-git merge upstream/master
+git merge upstream/develop
 ```
 
 Make sure everything still compiles, and test your changes. 
 
-Open a pull request for your feature, you need to use the Github website for that.
+Open a pull request to the `develop` branch for your feature, you need to use the Github website for that.
 
 Create another branch for the next feature, you may delete the branch once your pull request has been merged to the upstream repository.
 
@@ -61,3 +63,13 @@ Edit `.git/config` and add the last line
 ## Checkout pull requests 
 
 Do `git checkout pull/origin/<n>` to checkout the pull request `<n>`. 
+
+# Releases and Git Flow
+
+In the Git Flow, there are two branches with an infinite lifetime: `master` and `develop`. Each commit to `master` is a new release and has an associated tag. The `develop` branch evolves towards the next release. Developers create branches for new features from the `develop` branch and merge the completed features into it through pull requests. 
+
+When preparing a release, a branch `release-x.y.z` is branched off `develop`, and only bugfixes are merged into it. The `release-x.y.z` branch is ultimately merged into `master` and tagged with `x.y.z`.
+
+It may be useful to note that the Git Flow model uses `hotfix-X` branches that are created from `master` and merged back there to fix critical bugs after a release. 
+
+See the [Git Flow Model Documentation](http://nvie.com/posts/a-successful-git-branching-model/).
