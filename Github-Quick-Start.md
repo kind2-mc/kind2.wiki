@@ -18,10 +18,11 @@ Clone the forked repository on your computer.
 git clone git@github.com:USERNAME/kind2.git
 ```
 
-Now create a branch with a sensible name for the feature you are working on. 
+Now create a branch with a sensible name for the feature you are working on, and push that branch to your remote repository on Github.
 
 ```
 git checkout -b FEATURE
+git push -u origin FEATURE
 ```
 
 Create a branch for each feature, you do not need to fork and clone each time. 
