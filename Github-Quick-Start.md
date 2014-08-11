@@ -18,6 +18,28 @@ Clone the forked repository on your computer.
 git clone git@github.com:USERNAME/kind2.git
 ```
 
+You will want to have your repository configured with the Kind 2 repository as additional remote to update your sources. First do `git remote -v` to see the current configured remote repository for your fork. You should see this output
+
+```
+origin  git@github.com:USERNAME/kind2.git
+origin  git@github.com:USERNAME/kind2.git
+```
+
+Now execute the following command to add the Kind 2 repository as `upstream`:
+
+```
+git remote add upstream https://github.com/kind2-mc/kind2.git
+```
+
+Finally, execute `git remote -v` again and you should see the following output:
+
+```
+origin    git@github.com:USERNAME/kind2.git (fetch)
+origin    git@github.com:USERNAME/kind2.git (push)
+upstream  https://github.com/kind2-mc/kind2.git (fetch)
+upstream  https://github.com/kind2-mc/kind2.git (push)
+```
+
 Now create a branch with a sensible name for the feature you are working on, and push that branch to your remote repository on Github.
 
 ```
