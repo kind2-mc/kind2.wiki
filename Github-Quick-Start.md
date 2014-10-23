@@ -77,15 +77,15 @@ Checkout pull requests locally to test before merging, see https://help.github.c
 Edit `.git/config` and add the last line
 
 ```
-[remote "origin"]
-  url = git@github.com:<USERNAME>/<REPO_NAME>.git
-  fetch = +refs/heads/*:refs/remotes/origin/*
-  fetch = +refs/pull/*/head:refs/pull/origin/*
+[remote "upstream"]
+  url = git@github.com:kind2-mc/kind2.git
+  fetch = +refs/heads/*:refs/remotes/upstream/*
+  fetch = +refs/pull/*/head:refs/pull/upstream/*
 ```
 
 ## Checkout pull requests 
 
-Do `git checkout pull/origin/<n>` to checkout the pull request `<n>`. 
+Do `git checkout pull/upstream/<n>` to checkout the pull request `<n>`. 
 
 # Releases and Git Flow
 
